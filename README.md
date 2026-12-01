@@ -1,2 +1,13 @@
-# Veganfarm
-**VEGANFARM** is an independent animal and human welfare movement established in 2025, founded by Harshit Dedhia. We support animal rescuers across India through funding assistance and provide free online English education to students in aashrams in Mumbai and Virar.
+# VEGANFARM Movement — Previous Repository
+
+**Official website: https://veganfarmmovement.github.io/Welfare/**
+
+This is an earlier VEGANFARM project repository. The current official website and public information are maintained at the link above.
+
+VEGANFARM is an independent, currently unregistered animal-welfare and vegan-awareness movement founded by Harshit Dedhia.
+
+Our work includes supporting independent animal rescuers with treatment assistance, promoting vegan awareness, and supporting education initiatives.
+
+For current projects, updates, volunteering opportunities and contact information, visit our official website.
+
+**Contact:** veganfarmmovement@gmail.com
